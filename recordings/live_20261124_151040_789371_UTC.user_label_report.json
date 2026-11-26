@@ -1,0 +1,42 @@
+{
+  "source": "recordings\\live_20261124_151040_789371_UTC.jsonl",
+  "source_sha256": "4f7b15ff8d3867925f0aebcce0106efa812c477f64d06e72916cb3701ef30e13",
+  "ground_truth": "EMPTY",
+  "label_source": "User explicitly confirmed region was EMPTY during all sixteen predictions",
+  "raw_predictions": {
+    "WALKING": 16
+  },
+  "raw_correct_windows": 0,
+  "windows": 16,
+  "raw_mean_probabilities": [
+    0.0,
+    9.34302806854248e-06,
+    0.9999906569719315
+  ],
+  "test_data_used_for_classifier_or_support_threshold_fitting": false,
+  "support_limit": 1.371896505355835,
+  "support_distances": [
+    8.543176831611321,
+    8.352574071830622,
+    8.143561061218884,
+    7.661401355691096,
+    7.7327539864261565,
+    7.950890711375803,
+    8.105051290002951,
+    8.499654831246254,
+    8.287276687180157,
+    8.142821697346251,
+    7.662307570725923,
+    7.043632317424869,
+    6.396288813371586,
+    6.041211629827281,
+    6.480240896713502,
+    7.114833484893573
+  ],
+  "guarded_display_counts": {
+    "UNCALIBRATED": 16
+  },
+  "guarded_coverage": 0.0,
+  "guarded_recognition_accuracy": null,
+  "warning": "Retrospective failure replay. Abstention is not correct EMPTY recognition; overlapping windows are not independent trials."
+}

@@ -1,0 +1,274 @@
+{
+  "profile": "binary_reference_three_class_v2",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "counts": {
+    "EMPTY": {
+      "label": "EMPTY",
+      "raw_packets": 2989,
+      "valid_windows": 57,
+      "train": 33,
+      "validation": 16,
+      "rejected": {},
+      "last_fit_window_end": 18.0,
+      "first_validation_window_start": 20.5
+    },
+    "SITTING": {
+      "label": "SITTING",
+      "raw_packets": 3461,
+      "valid_windows": 67,
+      "train": 39,
+      "validation": 20,
+      "rejected": {},
+      "last_fit_window_end": 21.0,
+      "first_validation_window_start": 23.5
+    },
+    "WALKING": {
+      "label": "WALKING",
+      "raw_packets": 4462,
+      "valid_windows": 87,
+      "train": 52,
+      "validation": 27,
+      "rejected": {},
+      "last_fit_window_end": 27.5,
+      "first_validation_window_start": 30.0
+    }
+  },
+  "counts_by_class": {
+    "EMPTY": {
+      "raw_packets": 2989,
+      "valid_windows": 57,
+      "train": 33,
+      "validation": 16
+    },
+    "SITTING": {
+      "raw_packets": 3461,
+      "valid_windows": 67,
+      "train": 39,
+      "validation": 20
+    },
+    "WALKING": {
+      "raw_packets": 4462,
+      "valid_windows": 87,
+      "train": 52,
+      "validation": 27
+    }
+  },
+  "dimensions": 227,
+  "active_carriers": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "threshold": 0.5,
+  "activity_feature_set": "motion",
+  "activity_dimensions": 113,
+  "input_support_limit": 2.718194007873535,
+  "input_support_method": "nearest fitting-window RMS distance after presence StandardScaler",
+  "calibration_supported_windows": 63,
+  "calibration_validation_windows": 63,
+  "activity_feature_comparison": {
+    "motion": {
+      "SITTING": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1-score": 0.975609756097561,
+        "support": 20.0
+      },
+      "WALKING": {
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9811320754716981,
+        "support": 27.0
+      },
+      "accuracy": 0.9787234042553191,
+      "macro avg": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9814814814814814,
+        "f1-score": 0.9783709157846295,
+        "support": 47.0
+      },
+      "weighted avg": {
+        "precision": 0.9797365754812564,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.9787821523337674,
+        "support": 47.0
+      }
+    },
+    "amplitude": {
+      "SITTING": {
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1-score": 0.975609756097561,
+        "support": 20.0
+      },
+      "WALKING": {
+        "precision": 1.0,
+        "recall": 0.9629629629629629,
+        "f1-score": 0.9811320754716981,
+        "support": 27.0
+      },
+      "accuracy": 0.9787234042553191,
+      "macro avg": {
+        "precision": 0.9761904761904762,
+        "recall": 0.9814814814814814,
+        "f1-score": 0.9783709157846295,
+        "support": 47.0
+      },
+      "weighted avg": {
+        "precision": 0.9797365754812564,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.9787821523337674,
+        "support": 47.0
+      }
+    }
+  },
+  "enter_threshold": 0.5,
+  "exit_threshold": 0.5,
+  "presence_threshold_selection_balanced_accuracy": 1.0,
+  "classification_report": {
+    "EMPTY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 16.0
+    },
+    "SITTING": {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1-score": 0.975609756097561,
+      "support": 20.0
+    },
+    "WALKING": {
+      "precision": 1.0,
+      "recall": 0.9629629629629629,
+      "f1-score": 0.9811320754716981,
+      "support": 27.0
+    },
+    "accuracy": 0.9841269841269841,
+    "macro avg": {
+      "precision": 0.9841269841269842,
+      "recall": 0.9876543209876543,
+      "f1-score": 0.9855806105230863,
+      "support": 63.0
+    },
+    "weighted avg": {
+      "precision": 0.9848828420256992,
+      "recall": 0.9841269841269841,
+      "f1-score": 0.9841708120585249,
+      "support": 63.0
+    }
+  },
+  "calibration_display_checks": {
+    "EMPTY": {
+      "expected": "EMPTY",
+      "starting_windows": 4,
+      "displayed": {
+        "EMPTY": 12
+      }
+    },
+    "SITTING": {
+      "expected": "SITTING",
+      "starting_windows": 3,
+      "displayed": {
+        "SITTING": 17
+      }
+    },
+    "WALKING": {
+      "expected": "WALKING",
+      "starting_windows": 3,
+      "displayed": {
+        "WALKING": 24
+      }
+    }
+  },
+  "confusion_matrix": [
+    [
+      16,
+      0,
+      0
+    ],
+    [
+      0,
+      20,
+      0
+    ],
+    [
+      0,
+      1,
+      26
+    ]
+  ],
+  "mean_probabilities_by_true_class": {
+    "EMPTY": [
+      0.9991272687911987,
+      0.0008724707877263427,
+      2.599958577320649e-07
+    ],
+    "SITTING": [
+      0.0037177621852606535,
+      0.9931147694587708,
+      0.0031674853526055813
+    ],
+    "WALKING": [
+      0.004442919045686722,
+      0.024954570457339287,
+      0.9706025123596191
+    ]
+  },
+  "validation_is_independent": false,
+  "warning": "Disjoint calibration tails select the presence threshold; these scores are not independent live accuracy."
+}

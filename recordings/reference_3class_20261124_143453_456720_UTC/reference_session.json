@@ -1,0 +1,48 @@
+{
+  "format": "binary_reference_three_class_v1",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "signature": "1ed426d07e1dfa5438a4db3e025dff51acbf67f98db1ef56add5f7d1e7c889f8",
+  "complete": true,
+  "phases": [
+    {
+      "name": "EMPTY_STILL",
+      "label": "EMPTY",
+      "file": "phase_01_EMPTY_STILL.npz",
+      "sha256": "b7675f4695e8c77c0230c11a36a9ecb17b7c3b8cf1c1e868184b5c66eedbda9f"
+    },
+    {
+      "name": "EMPTY_OPERATOR_MOVEMENT",
+      "label": "EMPTY",
+      "file": "phase_02_EMPTY_OPERATOR_MOVEMENT.npz",
+      "sha256": "805ab293a1ea83239255afe26e1ba1a42c39eb48d324ee3bbaf09c91929b2d69"
+    },
+    {
+      "name": "SITTING",
+      "label": "SITTING",
+      "file": "phase_03_SITTING.npz",
+      "sha256": "e5bd421dfdae072c1f866c22f677712145c692e1b35ceb2d1e200a7366e7c717"
+    },
+    {
+      "name": "WALKING",
+      "label": "WALKING",
+      "file": "phase_04_WALKING.npz",
+      "sha256": "a11c5bf5ea43e1f55f5d7aa6507252eca4c6c27e4e9e0ceaa4479f6e58950806"
+    },
+    {
+      "name": "SITTING_AFTER_WALKING",
+      "label": "SITTING",
+      "file": "phase_05_SITTING_AFTER_WALKING.npz",
+      "sha256": "d9dc17c7e2d79e57c9c59326e478000442a0c441bbd6ef3f5b39fdaf56d16c1b"
+    },
+    {
+      "name": "EMPTY_AFTER_OCCUPANCY",
+      "label": "EMPTY",
+      "file": "phase_06_EMPTY_AFTER_OCCUPANCY.npz",
+      "sha256": "df286fd9a975008f79849d7f9bcaca0c367f2a033abe193306fb7c6dcce67fde"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#0d1117"/>
+  <rect x="0" y="0" width="1400" height="56" fill="#21262d"/>
+  <circle cx="30" cy="28" r="10" fill="#ff5f57"/><circle cx="60" cy="28" r="10" fill="#febc2e"/><circle cx="90" cy="28" r="10" fill="#28c840"/>
+  <text x="700" y="35" text-anchor="middle" fill="#c9d1d9" font-family="Consolas, monospace" font-size="20">PowerShell — Example output (documentation)</text>
+  <g font-family="Consolas, monospace" font-size="23" xml:space="preserve">
+    <text x="40" y="105" fill="#d2a8ff">GUIDED HARDWARE TEST: test data are never fitted to the model.</text>
+    <text x="40" y="170" fill="#58a6ff">TEST 1/5: EMPTY</text>
+    <text x="70" y="205" fill="#c9d1d9">TEST 1: expected EMPTY; raw correct 27/27; displayed {'EMPTY': 23}</text>
+    <text x="40" y="265" fill="#58a6ff">TEST 2/5: SITTING</text>
+    <text x="70" y="300" fill="#c9d1d9">TEST 2: expected SITTING; raw correct 27/27; displayed {'SITTING': 27}</text>
+    <text x="40" y="360" fill="#58a6ff">TEST 3/5: EMPTY</text>
+    <text x="70" y="395" fill="#c9d1d9">TEST 3: expected EMPTY; raw correct 27/27; displayed {'EMPTY': 27}</text>
+    <text x="40" y="455" fill="#58a6ff">TEST 4/5: WALKING</text>
+    <text x="70" y="490" fill="#c9d1d9">TEST 4: expected WALKING; raw correct 27/27; displayed {'WALKING': 27}</text>
+    <text x="40" y="550" fill="#58a6ff">TEST 5/5: EMPTY</text>
+    <text x="70" y="585" fill="#c9d1d9">TEST 5: expected EMPTY; raw correct 27/27; displayed {'EMPTY': 27}</text>
+    <text x="40" y="665" fill="#7ee787">ACTUAL PROMPTED HARDWARE TEST</text>
+    <text x="40" y="710" fill="#c9d1d9">EMPTY: passed     SITTING: passed     WALKING: passed</text>
+    <text x="40" y="775" fill="#ffcc66">Test data are evaluation-only; they are never used to train the model.</text>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "format": "iota_four_phase_multiclass_v1",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "collection_complete": false,
+  "phases": []
+}

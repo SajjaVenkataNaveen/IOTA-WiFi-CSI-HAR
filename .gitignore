@@ -8,3 +8,10 @@ venv/
 *.npz
 *.pkl
 *.joblib
+
+# ESP32 generated build files
+.build/
+
+# Include CSI recordings
+!recordings/
+!recordings/**/*.npz

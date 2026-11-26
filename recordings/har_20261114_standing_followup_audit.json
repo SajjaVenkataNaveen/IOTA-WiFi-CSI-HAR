@@ -1,0 +1,239 @@
+{
+  "true_activity": "STANDING",
+  "windows": 27,
+  "used_for_selection": false,
+  "results": [
+    {
+      "name": "REFERENCE empty/baseline/LR/PCA15/native-probabilities",
+      "prediction_counts": {
+        "WALKING": 5,
+        "STANDING": 22
+      },
+      "mean_probabilities": [
+        0.00018260649004294815,
+        9.462511233818348e-15,
+        0.7892403682887634,
+        0.21057702522118418
+      ],
+      "median_feature_z_rms": 2.4382753372192383
+    },
+    {
+      "name": "empty/baseline/LR/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 26,
+        "EMPTY": 1
+      },
+      "mean_probabilities": [
+        0.13734138861845777,
+        2.8422578934403246e-07,
+        0.5602090938395743,
+        0.3024492333161786
+      ],
+      "median_feature_z_rms": 2.4382753372192383
+    },
+    {
+      "name": "empty/baseline/LR/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.12873462597298563,
+        2.8981205201619787e-07,
+        0.5634311736871551,
+        0.30783391052780734
+      ],
+      "median_feature_z_rms": 2.4382753372192383
+    },
+    {
+      "name": "empty/baseline/RBF-SVM/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 18,
+        "STANDING": 9
+      },
+      "mean_probabilities": [
+        0.030021751802389505,
+        0.0018676121400599255,
+        0.5026111034044253,
+        0.4654995326531253
+      ],
+      "median_feature_z_rms": 2.4382753372192383
+    },
+    {
+      "name": "empty/baseline/RBF-SVM/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 19,
+        "STANDING": 8
+      },
+      "mean_probabilities": [
+        0.029685297872432764,
+        0.001848540457613286,
+        0.48670209119773244,
+        0.4817640704722215
+      ],
+      "median_feature_z_rms": 2.4382753372192383
+    },
+    {
+      "name": "empty/temporal/LR/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 26,
+        "EMPTY": 1
+      },
+      "mean_probabilities": [
+        0.1292731279791824,
+        1.3712777954863343e-06,
+        0.538156653192611,
+        0.33256884755041116
+      ],
+      "median_feature_z_rms": 2.4088218212127686
+    },
+    {
+      "name": "empty/temporal/LR/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.11910373709512243,
+        1.1257600487617217e-06,
+        0.5407808164600363,
+        0.3401143206847925
+      ],
+      "median_feature_z_rms": 2.4088218212127686
+    },
+    {
+      "name": "empty/temporal/RBF-SVM/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 16,
+        "STANDING": 11
+      },
+      "mean_probabilities": [
+        0.031762022729807944,
+        0.0008023457318024463,
+        0.5544867688205891,
+        0.4129488627178005
+      ],
+      "median_feature_z_rms": 2.4088218212127686
+    },
+    {
+      "name": "empty/temporal/RBF-SVM/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 19,
+        "STANDING": 8
+      },
+      "mean_probabilities": [
+        0.030930187328586427,
+        0.00040357495635361926,
+        0.5122988243372563,
+        0.4563674133778037
+      ],
+      "median_feature_z_rms": 2.4088218212127686
+    },
+    {
+      "name": "train_union/baseline/LR/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.10856849858255026,
+        6.278381402639518e-07,
+        0.5746360904723523,
+        0.3167947831069571
+      ],
+      "median_feature_z_rms": 2.42744517326355
+    },
+    {
+      "name": "train_union/baseline/LR/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.10565731837835068,
+        6.864156001311504e-07,
+        0.5693186164615872,
+        0.3250233787444619
+      ],
+      "median_feature_z_rms": 2.42744517326355
+    },
+    {
+      "name": "train_union/baseline/RBF-SVM/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 17,
+        "STANDING": 10
+      },
+      "mean_probabilities": [
+        0.031874956250593174,
+        0.0003819283196252096,
+        0.5497182669942785,
+        0.4180248484355032
+      ],
+      "median_feature_z_rms": 2.42744517326355
+    },
+    {
+      "name": "train_union/baseline/RBF-SVM/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 19,
+        "STANDING": 8
+      },
+      "mean_probabilities": [
+        0.030934225553717925,
+        0.00037230965801872065,
+        0.5128957257242204,
+        0.4557977390640429
+      ],
+      "median_feature_z_rms": 2.42744517326355
+    },
+    {
+      "name": "train_union/temporal/LR/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.11479639309165057,
+        1.2469387392868114e-06,
+        0.5410128485799982,
+        0.34418951138961196
+      ],
+      "median_feature_z_rms": 2.397667407989502
+    },
+    {
+      "name": "train_union/temporal/LR/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "STANDING": 27
+      },
+      "mean_probabilities": [
+        0.10692937742012948,
+        1.5934602157059472e-06,
+        0.5394643861641263,
+        0.35360464295552857
+      ],
+      "median_feature_z_rms": 2.397667407989502
+    },
+    {
+      "name": "train_union/temporal/RBF-SVM/PCA15/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 16,
+        "STANDING": 11
+      },
+      "mean_probabilities": [
+        0.032247062455883053,
+        0.0004038748154934923,
+        0.5678374965319013,
+        0.39951156619672223
+      ],
+      "median_feature_z_rms": 2.397667407989502
+    },
+    {
+      "name": "train_union/temporal/RBF-SVM/no-PCA/temporal-calibration",
+      "prediction_counts": {
+        "WALKING": 19,
+        "STANDING": 8
+      },
+      "mean_probabilities": [
+        0.030871269238988967,
+        0.0003897889404088855,
+        0.5123276174046568,
+        0.45641132441594545
+      ],
+      "median_feature_z_rms": 2.397667407989502
+    }
+  ]
+}

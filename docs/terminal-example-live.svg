@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <rect width="1400" height="900" fill="#0d1117"/>
+  <rect x="0" y="0" width="1400" height="56" fill="#21262d"/>
+  <circle cx="30" cy="28" r="10" fill="#ff5f57"/><circle cx="60" cy="28" r="10" fill="#febc2e"/><circle cx="90" cy="28" r="10" fill="#28c840"/>
+  <text x="700" y="35" text-anchor="middle" fill="#c9d1d9" font-family="Consolas, monospace" font-size="20">PowerShell — Example output (documentation)</text>
+  <g font-family="Consolas, monospace" font-size="23" xml:space="preserve">
+    <text x="40" y="110" fill="#d2a8ff">LIVE WI-FI CSI HUMAN ACTIVITY RECOGNITION</text>
+    <text x="40" y="155" fill="#c9d1d9">Classes: EMPTY | SITTING | WALKING</text>
+    <text x="40" y="195" fill="#7ee787">Dashboard: http://127.0.0.1:8000</text>
+    <text x="40" y="270" fill="#58a6ff">PREDICTED ACTIVITY: EMPTY   | model scores EMPTY: 0.998 SITTING: 0.002 WALKING: 0.000</text>
+    <text x="40" y="340" fill="#ffcc66">PREDICTED ACTIVITY: SITTING | model scores EMPTY: 0.004 SITTING: 0.994 WALKING: 0.002</text>
+    <text x="40" y="410" fill="#3fb950">PREDICTED ACTIVITY: WALKING | model scores EMPTY: 0.001 SITTING: 0.003 WALKING: 0.996</text>
+    <text x="40" y="480" fill="#ffcc66">PREDICTED ACTIVITY: SITTING | model scores EMPTY: 0.006 SITTING: 0.991 WALKING: 0.003</text>
+    <text x="40" y="550" fill="#58a6ff">PREDICTED ACTIVITY: EMPTY   | model scores EMPTY: 0.999 SITTING: 0.001 WALKING: 0.000</text>
+    <text x="40" y="640" fill="#8b949e">The terminal and dashboard show the same finalized prediction.</text>
+    <text x="40" y="710" fill="#8b949e">Press CTRL+C to stop.</text>
+  </g>
+</svg>

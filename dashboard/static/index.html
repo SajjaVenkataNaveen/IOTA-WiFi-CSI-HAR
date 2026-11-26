@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Local real-time Wi-Fi CSI human activity dashboard">
+  <title>IoTA · Wi-Fi CSI Activity Recognition</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M9 22a21 21 0 0 1 30 0M15 28a13 13 0 0 1 18 0M21 34a5 5 0 0 1 6 0"/><circle cx="24" cy="39" r="2.5"/></svg>
+      </div>
+      <div class="heading-group">
+        <p class="eyebrow">IoTA · Internet of Things and Applications</p>
+        <h1>Wi-Fi CSI-Based Human Activity Recognition</h1>
+        <p class="subtitle">Contactless Indoor Activity Sensing</p>
+      </div>
+      <div class="connection-pill" id="connection-pill" data-state="connecting" role="status" aria-live="polite">
+        <span class="status-dot"></span>
+        <span id="connection-text">Connecting</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="activity-card" id="activity-card" data-activity="WAITING" aria-labelledby="activity-label">
+        <div class="card-topline">
+          <span>CURRENT ACTIVITY</span>
+          <span class="live-badge" id="live-badge">WAITING</span>
+        </div>
+
+        <div class="activity-content">
+          <div class="activity-icon" id="activity-icon" aria-hidden="true">
+            <svg class="icon icon-waiting" viewBox="0 0 120 120"><circle cx="60" cy="60" r="43"/><path d="M60 34v28l18 10"/></svg>
+          </div>
+          <div class="activity-copy">
+            <h2 id="activity-label">WAITING</h2>
+            <p id="activity-description">Waiting for the first finalized model prediction.</p>
+          </div>
+        </div>
+
+        <div class="metrics" aria-label="Prediction details">
+          <div class="metric">
+            <span class="metric-label">Occupancy</span>
+            <strong id="occupancy-value">Unavailable</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Model confidence</span>
+            <strong id="confidence-value">—</strong>
+          </div>
+          <div class="metric">
+            <span class="metric-label">Last prediction</span>
+            <strong id="timestamp-value">—</strong>
+          </div>
+        </div>
+
+        <p class="lifecycle-message" id="lifecycle-message" aria-live="polite">Recognition system is starting.</p>
+      </section>
+
+      <section class="supported-section" aria-labelledby="supported-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">MODEL OUTPUTS</p>
+            <h2 id="supported-title">Supported activities</h2>
+          </div>
+          <p>Display-only indicators from the protected recognition pipeline.</p>
+        </div>
+
+        <div class="activity-grid">
+          <article class="state-card" data-state-card="EMPTY">
+            <svg viewBox="0 0 72 72" aria-hidden="true"><path d="M13 58V26l23-14 23 14v32H13Z"/><path d="M26 58V39h20v19M31 29h10"/></svg>
+            <div><strong>EMPTY</strong><span>No person detected</span></div>
+          </article>
+          <article class="state-card" data-state-card="SITTING">
+            <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="36" cy="13" r="7"/><path d="M35 22v18h17l5 20M35 31H23v18h28M23 49l-5 11"/></svg>
+            <div><strong>SITTING</strong><span>Seated participant</span></div>
+          </article>
+          <article class="state-card" data-state-card="WALKING">
+            <svg viewBox="0 0 72 72" aria-hidden="true"><circle cx="39" cy="11" r="7"/><path d="m36 21-8 17 12 8 8 15M29 37l-12 9M36 22l13 10 9-4M39 46 27 61"/></svg>
+            <div><strong>WALKING</strong><span>Movement through region</span></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Camera-Free</span><span>Contactless</span><span>ESP32-C6</span>
+      <p>Local academic IoT demonstration · No cloud connection</p>
+    </footer>
+  </div>
+
+  <template id="icon-empty"><svg class="icon icon-empty" viewBox="0 0 120 120"><path d="M19 98V43l41-25 41 25v55H19Z"/><path d="M43 98V67h34v31M50 49h20"/></svg></template>
+  <template id="icon-sitting"><svg class="icon icon-sitting" viewBox="0 0 120 120"><circle cx="60" cy="21" r="12"/><path d="M58 37v31h28l9 34M58 52H38v31h47M38 83l-9 19"/></svg></template>
+  <template id="icon-walking"><svg class="icon icon-walking" viewBox="0 0 120 120"><circle cx="66" cy="18" r="12"/><path d="m60 36-13 29 20 13 14 25M48 63 27 79M60 38l22 17 16-7M67 78l-20 26"/></svg></template>
+  <script src="/app.js" defer></script>
+</body>
+</html>

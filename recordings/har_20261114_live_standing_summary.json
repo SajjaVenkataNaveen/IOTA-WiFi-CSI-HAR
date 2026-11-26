@@ -1,0 +1,29 @@
+{
+  "har_standing_live": {
+    "predictions": 26,
+    "raw": {
+      "WALKING": 26
+    },
+    "smoothed": {
+      "WALKING": 26
+    },
+    "displayed": {
+      "STARTING": 2,
+      "WALKING": 24
+    }
+  },
+  "har_standing_lr_live": {
+    "predictions": 26,
+    "raw": {
+      "STANDING": 23,
+      "EMPTY": 3
+    },
+    "smoothed": {
+      "STANDING": 26
+    },
+    "displayed": {
+      "STARTING": 2,
+      "STANDING": 24
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "format": "binary_reference_three_class_v2",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "signature": "13358ba309167d7365e42b24c43640b3192b177d0b4b570275d5f7f02754fe6b",
+  "complete": true,
+  "phases": [
+    {
+      "name": "EMPTY",
+      "label": "EMPTY",
+      "file": "phase_01_EMPTY.npz",
+      "sha256": "8af4d877b9e08854b9ec53fba99014897f4304454681be536ac64e99f54bfceb"
+    },
+    {
+      "name": "SITTING",
+      "label": "SITTING",
+      "file": "phase_02_SITTING.npz",
+      "sha256": "886df9258465591ff6de2f183bbf2ade78aa482eece4d2482031f1882b03318d"
+    },
+    {
+      "name": "WALKING",
+      "label": "WALKING",
+      "file": "phase_03_WALKING.npz",
+      "sha256": "0ed625ffe8e8bc25b7d5198bf1fd253b42d07e33492cbf7eaa3b60e3ba9ab6c9"
+    }
+  ]
+}

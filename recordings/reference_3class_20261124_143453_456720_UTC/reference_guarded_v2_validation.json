@@ -1,0 +1,325 @@
+{
+  "profile": "binary_reference_three_class_v2",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "counts": {
+    "EMPTY_STILL": {
+      "label": "EMPTY",
+      "raw_packets": 2951,
+      "valid_windows": 57,
+      "train": 33,
+      "validation": 16,
+      "rejected": {},
+      "last_fit_window_end": 18.0,
+      "first_validation_window_start": 20.5
+    },
+    "EMPTY_OPERATOR_MOVEMENT": {
+      "label": "EMPTY",
+      "raw_packets": 2961,
+      "valid_windows": 57,
+      "train": 33,
+      "validation": 16,
+      "rejected": {},
+      "last_fit_window_end": 18.0,
+      "first_validation_window_start": 20.5
+    },
+    "SITTING": {
+      "label": "SITTING",
+      "raw_packets": 3404,
+      "valid_windows": 67,
+      "train": 39,
+      "validation": 20,
+      "rejected": {},
+      "last_fit_window_end": 21.0,
+      "first_validation_window_start": 23.5
+    },
+    "WALKING": {
+      "label": "WALKING",
+      "raw_packets": 4345,
+      "valid_windows": 87,
+      "train": 52,
+      "validation": 27,
+      "rejected": {},
+      "last_fit_window_end": 27.5,
+      "first_validation_window_start": 30.0
+    },
+    "SITTING_AFTER_WALKING": {
+      "label": "SITTING",
+      "raw_packets": 2354,
+      "valid_windows": 47,
+      "train": 26,
+      "validation": 13,
+      "rejected": {},
+      "last_fit_window_end": 14.5,
+      "first_validation_window_start": 17.0
+    },
+    "EMPTY_AFTER_OCCUPANCY": {
+      "label": "EMPTY",
+      "raw_packets": 2810,
+      "valid_windows": 57,
+      "train": 33,
+      "validation": 16,
+      "rejected": {},
+      "last_fit_window_end": 18.0,
+      "first_validation_window_start": 20.5
+    }
+  },
+  "counts_by_class": {
+    "EMPTY": {
+      "raw_packets": 8722,
+      "valid_windows": 171,
+      "train": 99,
+      "validation": 48
+    },
+    "SITTING": {
+      "raw_packets": 5758,
+      "valid_windows": 114,
+      "train": 65,
+      "validation": 33
+    },
+    "WALKING": {
+      "raw_packets": 4345,
+      "valid_windows": 87,
+      "train": 52,
+      "validation": 27
+    }
+  },
+  "dimensions": 227,
+  "active_carriers": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56
+  ],
+  "threshold": 0.39,
+  "activity_feature_set": "motion",
+  "activity_dimensions": 113,
+  "input_support_limit": 1.371896505355835,
+  "input_support_method": "nearest fitting-window RMS distance after presence StandardScaler",
+  "calibration_supported_windows": 108,
+  "calibration_validation_windows": 108,
+  "activity_feature_comparison": {
+    "motion": {
+      "SITTING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 33.0
+      },
+      "WALKING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      }
+    },
+    "amplitude": {
+      "SITTING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 33.0
+      },
+      "WALKING": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 27.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 60.0
+      }
+    }
+  },
+  "enter_threshold": 0.39,
+  "exit_threshold": 0.39,
+  "presence_threshold_selection_balanced_accuracy": 1.0,
+  "classification_report": {
+    "EMPTY": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 48.0
+    },
+    "SITTING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 33.0
+    },
+    "WALKING": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 27.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 108.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 108.0
+    }
+  },
+  "calibration_display_checks": {
+    "EMPTY_STILL": {
+      "expected": "EMPTY",
+      "starting_windows": 4,
+      "displayed": {
+        "EMPTY": 12
+      }
+    },
+    "EMPTY_OPERATOR_MOVEMENT": {
+      "expected": "EMPTY",
+      "starting_windows": 4,
+      "displayed": {
+        "EMPTY": 12
+      }
+    },
+    "SITTING": {
+      "expected": "SITTING",
+      "starting_windows": 3,
+      "displayed": {
+        "SITTING": 17
+      }
+    },
+    "WALKING": {
+      "expected": "WALKING",
+      "starting_windows": 3,
+      "displayed": {
+        "WALKING": 24
+      }
+    },
+    "SITTING_AFTER_WALKING": {
+      "expected": "SITTING",
+      "starting_windows": 3,
+      "displayed": {
+        "SITTING": 10
+      }
+    },
+    "EMPTY_AFTER_OCCUPANCY": {
+      "expected": "EMPTY",
+      "starting_windows": 4,
+      "displayed": {
+        "EMPTY": 12
+      }
+    }
+  },
+  "confusion_matrix": [
+    [
+      48,
+      0,
+      0
+    ],
+    [
+      0,
+      33,
+      0
+    ],
+    [
+      0,
+      0,
+      27
+    ]
+  ],
+  "mean_probabilities_by_true_class": {
+    "EMPTY": [
+      0.9855291843414307,
+      0.014401483349502087,
+      6.933222903171554e-05
+    ],
+    "SITTING": [
+      0.11047869175672531,
+      0.8860772848129272,
+      0.003443951951339841
+    ],
+    "WALKING": [
+      0.013900982216000557,
+      0.012924355454742908,
+      0.9731745719909668
+    ]
+  },
+  "validation_is_independent": false,
+  "warning": "Disjoint calibration tails select the presence threshold; these scores are not independent live accuracy."
+}

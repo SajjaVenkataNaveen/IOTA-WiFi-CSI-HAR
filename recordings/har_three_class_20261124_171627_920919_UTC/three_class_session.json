@@ -1,0 +1,43 @@
+{
+  "format": "iota_four_phase_multiclass_v1",
+  "class_names": [
+    "EMPTY",
+    "SITTING",
+    "WALKING"
+  ],
+  "collection_complete": true,
+  "phases": [
+    {
+      "name": "EMPTY_BEFORE",
+      "label": "EMPTY",
+      "requested_seconds": 30,
+      "file": "phase_01_EMPTY_BEFORE.npz",
+      "packets": 2994,
+      "sha256": "0afb7ae6a553d21c0a2f4db3512c27c52c301886e5db14ff329f77cc5ea4110f"
+    },
+    {
+      "name": "SITTING",
+      "label": "SITTING",
+      "requested_seconds": 50,
+      "file": "phase_02_SITTING.npz",
+      "packets": 4955,
+      "sha256": "46269dd30df42c0a753637386ea67f2f846f305b07ffe733e94a5abbcf5ca030"
+    },
+    {
+      "name": "WALKING",
+      "label": "WALKING",
+      "requested_seconds": 50,
+      "file": "phase_03_WALKING.npz",
+      "packets": 4911,
+      "sha256": "243e37f0fa747cc94b18c270a0cfb9831cb0a00c786c4a016c7c3d0a44c673cc"
+    },
+    {
+      "name": "EMPTY_AFTER",
+      "label": "EMPTY",
+      "requested_seconds": 30,
+      "file": "phase_04_EMPTY_AFTER.npz",
+      "packets": 2985,
+      "sha256": "bf84e1228a3fa0e859637c2c8913434ff5db124187b13d515ce07b5664b6eb52"
+    }
+  ]
+}

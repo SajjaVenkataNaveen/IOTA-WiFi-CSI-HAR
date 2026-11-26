@@ -1,0 +1,22 @@
+{
+  "file": "two_person_test.jsonl",
+  "predictions": 93,
+  "span_seconds": 46.70205520000309,
+  "counts": {
+    "raw": {
+      "EMPTY": 92,
+      "SITTING": 1
+    },
+    "smoothed": {
+      "EMPTY": 93
+    },
+    "displayed": {
+      "STARTING": 2,
+      "EMPTY": 91
+    }
+  },
+  "minimum_packets_per_window": 164,
+  "exact_activity_phase_markers_available": false,
+  "model_generalization_established": false,
+  "operator_role_clarification": "Operator sits behind RX; separate participant performs activities."
+}
